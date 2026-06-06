@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوة مناقشة مشروع تخرج شهودة 🎓</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Reem+Kufi:wght@400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Background Animated Stars & Sparkles -->
+    <div class="stars-container" id="starsContainer"></div>
+
+    <div class="invitation-container">
+        <!-- Top Pharaonic Header Ornament -->
+        <header class="pharaonic-header">
+            <svg class="wing-sun-svg" viewBox="0 0 100 30" xmlns="http://www.w3.org/2000/svg">
+                <!-- Winged Solar Disk Motif -->
+                <path d="M 50 15 C 35 15, 20 8, 5 12 C 15 15, 30 18, 50 16 C 70 18, 85 15, 95 12 C 80 8, 65 15, 50 15 Z" fill="#ffd700" opacity="0.85"/>
+                <circle cx="50" cy="15" r="4" fill="#d4af37"/>
+                <circle cx="50" cy="15" r="5" stroke="#ffd700" stroke-width="0.5" fill="none"/>
+                <!-- Left wing feathers detail -->
+                <path d="M 35 15 Q 20 12, 10 13 M 38 16 Q 25 14, 15 15 M 40 17 Q 30 16, 20 17" stroke="#b59410" stroke-width="0.5" fill="none"/>
+                <!-- Right wing feathers detail -->
+                <path d="M 65 15 Q 80 12, 90 13 M 62 16 Q 75 14, 85 15 M 60 17 Q 70 16, 80 17" stroke="#b59410" stroke-width="0.5" fill="none"/>
+            </svg>
+            <div class="team-badge">
+                <span class="badge-text">تيم جولة 🗺️ رقم 11</span>
+            </div>
+        </header>
+
+        <!-- Main Card Wrapper -->
+        <main class="invitation-card">
+            <!-- Graduation Cap Floating Decor -->
+            <div class="grad-cap-decor">🎓</div>
+
+            <!-- Childhood Photo with Vintage Golden Frame -->
+            <div class="photo-wrapper">
+                <div class="golden-frame">
+                    <div class="gold-corner top-left"></div>
+                    <div class="gold-corner top-right"></div>
+                    <div class="gold-corner bottom-left"></div>
+                    <div class="gold-corner bottom-right"></div>
+                    <img src="shahoda.jpg" alt="Shahoda childhood" class="childhood-img">
+                </div>
+                <!-- Glowing Aura -->
+                <div class="glow-aura"></div>
+            </div>
+
+            <!-- Invitation Text -->
+            <section class="invitation-intro">
+                <h1 class="invitation-headline">
+                    <span class="highlight">شهوده بتدعوكو علشان مناقشه مشروع تخرجها</span>
+                </h1>
+                <p class="intro-caption">بكل حب وفرحة، مستنياكوا تشاركوني اللحظة دي وفرحة التخرج بعد تعب السنين كلها!</p>
+            </section>
+
+            <!-- Project & Team Info -->
+            <section class="project-details">
+                <div class="project-title-container">
+                    <span class="project-icon">🏛️</span>
+                    <h3>مشروع التخرج: <span class="gawla-text">جولة - GAWLA</span></h3>
+                </div>
+                <p class="project-description">
+                    "جولة" هو تطبيق سياحي تاريخي تفاعلي، بنحيي بيه التراث وبنسهل الفسح والسفر بروح مصرية مية في المية.
+                </p>
+            </section>
+
+            <!-- Timing and Location Card -->
+            <section class="event-schedule">
+                <div class="schedule-grid">
+                    <div class="schedule-item">
+                        <div class="schedule-icon">📅</div>
+                        <div class="schedule-label">اليوم والتاريخ</div>
+                        <div class="schedule-value">يوم الحد 7\6</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-icon">⏰</div>
+                        <div class="schedule-label">المعاد</div>
+                        <div class="schedule-value">الساعة 11:00 الصبح</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-icon">📍</div>
+                        <div class="schedule-label">فين؟</div>
+                        <div class="schedule-value">في الكلية - قاعة المناقشة</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Countdown Timer -->
+            <section class="countdown-section">
+                <h4 class="section-title">فاضل قد إيه على اللحظة المنتظرة؟ ⏳</h4>
+                <div class="countdown-container" id="countdown">
+                    <div class="time-block">
+                        <span class="time-num" id="days">00</span>
+                        <span class="time-unit">يوم</span>
+                    </div>
+                    <div class="time-block">
+                        <span class="time-num" id="hours">00</span>
+                        <span class="time-unit">ساعة</span>
+                    </div>
+                    <div class="time-block">
+                        <span class="time-num" id="minutes">00</span>
+                        <span class="time-unit">دقيقة</span>
+                    </div>
+                    <div class="time-block">
+                        <span class="time-num" id="seconds">00</span>
+                        <span class="time-unit">ثانية</span>
+                    </div>
+                </div>
+                <div class="event-finished-message" id="eventFinished">المناقشة بدأت دلوقتي! بالتوفيق يا شهودة 🎉🎓</div>
+            </section>
+
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="invitation-footer">
+            <p>حضوركم هينورنا ويفرحنا جداً ✨</p>
+            <p class="creator-tag">اتصمم بكل حب 💖 لتيم جولة رقم 11</p>
+        </footer>
+    </div>
+
+    <!-- JS Scripts -->
+    <script>
+        // Target Date: Sunday, June 7, 2026 at 11:00 AM
+        const targetDate = new Date("2026-06-07T11:00:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            if (difference < 0) {
+                document.getElementById("countdown").style.display = "none";
+                document.getElementById("eventFinished").style.display = "block";
+                return;
+            }
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = String(days).padStart(2, '0');
+            document.getElementById("hours").innerText = String(hours).padStart(2, '0');
+            document.getElementById("minutes").innerText = String(minutes).padStart(2, '0');
+            document.getElementById("seconds").innerText = String(seconds).padStart(2, '0');
+        }
+
+        // Run countdown immediately and then every second
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+
+
+        // Dynamically create background stars
+        const starsContainer = document.getElementById("starsContainer");
+        const starCount = 45;
+        for (let i = 0; i < starCount; i++) {
+            const star = document.createElement("div");
+            star.classList.add("star");
+            star.style.left = `${Math.random() * 100}%`;
+            star.style.top = `${Math.random() * 100}%`;
+            star.style.animationDelay = `${Math.random() * 8}s`;
+            star.style.animationDuration = `${5 + Math.random() * 10}s`;
+            const size = 2 + Math.random() * 4;
+            star.style.width = `${size}px`;
+            star.style.height = `${size}px`;
+            starsContainer.appendChild(star);
+        }
+
+        // Confetti explosion effect on window load
+        function createConfettiEffect() {
+            for (let i = 0; i < 70; i++) {
+                const confetto = document.createElement("div");
+                confetto.classList.add("confetto");
+                confetto.style.left = `${5 + Math.random() * 90}%`;
+                confetto.style.top = `95%`;
+                confetto.style.backgroundColor = ['#ffd700', '#f8f9fa', '#b59410', '#e5c158', '#ffffff'][Math.floor(Math.random() * 5)];
+                const size = 4 + Math.random() * 8;
+                confetto.style.width = `${size}px`;
+                confetto.style.height = `${size}px`;
+                confetto.style.transform = `rotate(${Math.random() * 360}deg)`;
+                
+                const xVelocity = -120 + Math.random() * 240;
+                const yVelocity = -400 - Math.random() * 250;
+                confetto.style.setProperty('--x', `${xVelocity}px`);
+                confetto.style.setProperty('--y', `${yVelocity}px`);
+                
+                starsContainer.appendChild(confetto);
+                
+                setTimeout(() => {
+                    confetto.remove();
+                }, 2000);
+            }
+        }
+
+        // Fire celebration confetti when the page loads
+        window.addEventListener('load', () => {
+            setTimeout(createConfettiEffect, 400);
+            // Repeat once more shortly after for extra pop
+            setTimeout(createConfettiEffect, 900);
+        });
+    </script>
+</body>
+</html>
